@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aero_dark">#FF06305F</color>
+    <color name="ic_bg">#FF1666B3</color>
+
+    <style name="Theme.AeroNotes" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/aero_dark</item>
+    </style>
+</resources>
